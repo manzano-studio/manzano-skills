@@ -1,0 +1,17 @@
+{
+  "name": "manzano-skills",
+  "description": "Manzano Studio plugin marketplace — skills for building on Manzano and Grove.",
+  "owner": {
+    "name": "Manzano Studio",
+    "email": "matt.ho@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "manzano",
+      "description": "Getting started + conventions for building applications on Manzano (Grove DSL, manzano CLI, @manzanohq/components, Svelte, Unpoly).",
+      "version": "0.1.0",
+      "source": "./",
+      "author": { "name": "Manzano Studio", "email": "matt.ho@gmail.com" }
+    }
+  ]
+}

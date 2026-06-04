@@ -1,0 +1,10 @@
+{
+  "name": "manzano",
+  "description": "Skills for building applications on Manzano (the platform around the Grove DSL): getting started, the manzano CLI, project structure, and the platform's UI conventions (@manzanohq/components, Svelte, Unpoly).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Manzano Studio",
+    "email": "matt.ho@gmail.com"
+  },
+  "homepage": "https://docs.manzano.studio"
+}
