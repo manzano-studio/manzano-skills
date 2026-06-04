@@ -16,7 +16,7 @@ That's it — the skills activate automatically when you're working on a Manzano
 
 ### Plugin: `manzano`
 
-- **`getting-started-with-manzano`** — installs/runs the `manzano` CLI, scaffolds a project,
+- **`manzano`** — installs/runs the `manzano` CLI, scaffolds a project,
   explains the project layout, and (importantly) encodes the platform's UI conventions:
   - UI components: **`@manzanohq/components`** (`mz-*` web components)
   - App framework: **Svelte / SvelteKit (Svelte 5 runes)** — not React

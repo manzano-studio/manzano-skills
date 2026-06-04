@@ -1,5 +1,5 @@
 ---
-name: getting-started-with-manzano
+name: manzano
 description: >-
   Getting started building applications on Manzano — the platform around the Grove DSL
   (Grove is the data + behavior core: records, events, actions, queries, workflows; the
